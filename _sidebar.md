@@ -1,5 +1,5 @@
 * [简介](/)
-* [下载](./t/download.md)
+* [下载](download.md)
 * [安装](install.md)
 * [指令](command.md)
 * [基础配置](basic_config.md)
