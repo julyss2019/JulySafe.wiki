@@ -1,5 +1,9 @@
 # 更新日志
 
-## 2021/02/17
+## 2021/02/18 v2.0.3
 
-* 
+* 修复了倒计时时重载导致 BossBar 异常的 Bug。
+* 修复了 `entity_spawn_interval_limit` 模块失效的 Bug。
+* 修复了阳光传感器导致 `redstone_limit` 误判的 Bug。
+* 增加了绕过 `chat_limit` 模块的权限。
+
