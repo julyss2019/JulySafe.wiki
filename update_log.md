@@ -7,3 +7,7 @@
 * 修复了阳光传感器导致 `redstone_limit` 模块误判的 Bug。
 * 增加了绕过 `chat_limit` 模块的权限（`JulySafe.ChatLimit.Bypass`）。
 
+## 2021/05/04 v2.0.4
+
+* 修复了 `quick_shop_bug_fix` 模块在 1.13.2 版本以下的 Bug。
+* 增加了 `NAME` 实体匹配器用于匹配 Mod 生物。

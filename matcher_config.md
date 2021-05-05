@@ -212,7 +212,7 @@ regexes:
 ```yaml
 type: ENUM
 regexes:
-- '.*ZOMBIE.*'
+- 'ZOMBIE.*'
 - 'PIG'
 ```
 
@@ -243,10 +243,13 @@ classes:
 常用类：
 
 * Monster
+
   怪物
 * Animals
+
   动物
 * Boss
+
   末影龙，凋零
 
 #### 样例
@@ -260,6 +263,22 @@ classes:
 这里匹配了所有动物。
 
 ### 实体名匹配器
+
+该匹配器主要用于匹配 Mod 实体。
+
+#### 格式
+
+```yaml
+type: NAME
+regexes:
+- '正则表达式1'
+- '正则表达式2'
+- '...'
+```
+
+使用 `/jsafe helper toggleEntityHelper` 来开启实体帮助者，右键实体来获取实体名（name）。
+
+### 自定义实体名匹配器
 
 #### 格式
 
@@ -276,10 +295,10 @@ regexes:
 ```yaml
 type: CUSTOM_NAME
 regexes:
-- '§[a-zA-Z0-9]已绑定'
+- 'Zombie'
 ```
 
-这里匹配了包含已绑定lore（+颜色代码）的物品。
+这里匹配了 `僵尸` 实体。
 
 ### Metadata 匹配器
 
