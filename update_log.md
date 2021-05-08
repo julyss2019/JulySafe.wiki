@@ -11,3 +11,7 @@
 
 * 修复了 `quick_shop_bug_fix` 模块在 1.13.2 版本以下的 Bug。
 * 增加了 `NAME` 实体匹配器用于匹配 Mod 生物。
+
+## 2021/05/08 v2.0.5
+
+* 绕过了 QuickShop(作者: Ghost_chu) 检查。
