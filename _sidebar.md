@@ -3,8 +3,8 @@
 * [安装](install.md)
 * [指令](command.md)
 * [基础配置](basic_config.md)
+* [倒计时通知配置](countdown_notifaction.md)
 * [匹配器配置](matcher_config.md)
 * [更新日志](update_log.md)
-
 * [关于](about.md)
 
