@@ -19,9 +19,13 @@ player_pickup_record:
   enabled: true # 是否开启
 # 实体清理
 clean_entity:
-  bossbar:
-    color: YELLOW
-    style: SOLID
+  # 倒计时
+  countdown_notifaction:
+    type: BOSSBAR # 倒计时类型
+    # 参数
+    properties:
+      color: YELLOW
+      style: SOLID
   enabled: true # 是否开启
   interval: 300 # 间隔：秒
   worlds: # 世界正则表达式
@@ -50,10 +54,12 @@ clean_entity:
   countdown_seconds: 60 # 倒计时，秒
 # 清理掉落物
 clean_drop:
-  bossbar:
-    color: YELLOW
-    style: SOLID
   enabled: true # 是否开启
+  countdown_notifaction:
+    type: BOSSBAR
+    properties:
+      color: YELLOW
+      style: SOLID
   worlds: # 世界正则表达式
     - '.*'
   target:
@@ -89,7 +95,7 @@ entity_spawn_interval_limit:
   enabled: true # 是否开启
   worlds: # 世界正则表达式
     - '.*'
-  intervals:
+  limits:
     '1':
       interval: 1000
       target:
@@ -133,7 +139,7 @@ anti_entity_farm:
 # QuickShop 偷东西bug修复
 quickshop_bug_fix:
   enabled: true # 是否开启
-# 禁止非法插件
+# 禁止非法玩家
 anti_illegal_player:
   enabled: false # 是否开启
   deop_on_quit: true # 下线就取消OP
@@ -164,12 +170,20 @@ chat_limit:
     - '[草操艹]你[吗妈]'
   replace_string: '*' # 替换字符串，
   cancelled: false # 是否直接取消发送
+# 命令限制
+command_limit:
+  enabled: true
+  # 黑名单正则表达式
+  blacklist:
+    - '/minecraft:.*'
 # 自动重启
 auto_restart:
   enabled: false
-  bossbar:
-    color: YELLOW
-    style: SOLID
+  countdown_notifaction:
+    type: BOSSBAR
+    properties:
+      color: YELLOW
+      style: SOLID
   times: # 24小时制
     - '23:00:00'
   countdown_seconds: 60 # 倒计时时间
